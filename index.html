@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Store Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Store Management System</h1>
+    <div class="box-container">
+        <div class="box red">
+            <h3>Total Expenses</h3>
+            <h4 id="totalExpen">0</h4>
+        </div>
+        <div class="box green">
+            <h3>Total Income</h3>
+            <h4 id="totalInco">0</h4>
+        </div>
+        <div class="box brown">
+            <h3>Total Porfit</h3>
+            <h4 id="totalPro">0</h4>
+        </div>
+    </div>
+    <div class="form">
+        <label for="itemName">
+            Item Name: <input type="text" id="itemName" placeholder="Enter your Item Name" required>
+        </label>
+        <label for="itemAmount">
+            Item Amount: <input type="number" id="itemAmount" placeholder="Enter your Item Amount" required>
+        </label>
+        <button onclick="calculatorProfit()">Check Profit/Loss</button>
+    </div>
+    <div id="lists">
+        <h2>Trcatation</h2>
+    </div>
+</body>
+<script src="script.js"></script>
+
+</html>
